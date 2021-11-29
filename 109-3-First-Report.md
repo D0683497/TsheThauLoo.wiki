@@ -12,7 +12,7 @@
 + 企業使用者建立及修改公司資料功能完成
 + 使用者上傳履歷功能完成
 
-## 二、目前約完成 50% 之進度，比預計的進度 (:black_large_square:稍微 :white_large_square:嚴重)(:white_large_square:落後 :black_large_square:超前)。
+## 二、目前約完成 40% 之進度，比預計的進度 (:black_large_square:稍微 :white_large_square:嚴重)(:white_large_square:落後 :black_large_square:超前)。
 
 主要原因：因活動功能包含較多的子功能，因此需要花費較多時間建立相關頁面。
 
