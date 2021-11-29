@@ -11,9 +11,9 @@
 + 不同角色的權限控管（包含前端及後端）
 + 後續完成專案的部署方式
 
-## 二、目前約完成 50% 之進度，比預計的進度 (:white_medium_square:稍微 :black_medium_square:嚴重)(:black_medium_square:落後 :white_medium_square:超前)。
+## 二、目前約完成 50% 之進度，比預計的進度 (:white_large_square:稍微 :black_large_square:嚴重)(:black_large_square:落後 :white_large_square:超前)。
 
-主要原因:因為學習 Angular 及 Angular 使用 API 的方式獲取資料花費較多時間。
+主要原因：因為學習 Angular 及 Angular 使用 API 的方式獲取資料花費較多時間。
 
 ## 三、下次主要工作
 
