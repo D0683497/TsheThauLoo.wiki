@@ -40,4 +40,4 @@
 
 本次專題將會以下列流程階段式進行
 
-![圖 1 開發規劃流程圖](/images/Chapter-One/1.webp)
+![圖 1 開發規劃流程圖](/D0683497/TsheThauLoo/wiki/images/Chapter-One/1.webp)

@@ -361,15 +361,15 @@
 
 ### 3.2.2 程式流程設計
 
-![圖 2 帳號相關功能流程圖](/images/Chapter-Three/1.webp)
+![圖 2 帳號相關功能流程圖](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/1.webp)
 
-![圖 3 活動流程圖](/images/Chapter-Three/2.webp)
+![圖 3 活動流程圖](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/2.webp)
 
-![圖 4 履歷活動流程圖](/images/Chapter-Three/3.webp)
+![圖 4 履歷活動流程圖](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/3.webp)
 
 ## 3.3 系統實作
 
-![圖 5 系統架構圖](/images/Chapter-Three/4.webp)
+![圖 5 系統架構圖](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/4.webp)
 
 在前端框架中較有名氣的主要為 Angular、React 及 Vue。Angular 在三者中在往後的版本升級的策略相較於 React 及 Vue 更加完善。且 Angular 透過 TypeScript 強型別語言做為開發基礎，擁有完整的開發體驗、較佳的速度與效能作為其競爭優勢。
 
@@ -379,44 +379,44 @@
 
 ### 3.3.1 資料庫設計
 
-![圖 6 資料庫架構](/images/Chapter-Three/5.webp)
+![圖 6 資料庫架構](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/5.webp)
 
-![圖 7 資料庫 ER Model](/images/Chapter-Three/6.webp)
+![圖 7 資料庫 ER Model](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/6.webp)
 
-![圖 8 使用者相關資料表](/images/Chapter-Three/7.webp)
+![圖 8 使用者相關資料表](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/7.webp)
 
-![圖 9 企業相關資料表](/images/Chapter-Three/8.webp)
+![圖 9 企業相關資料表](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/8.webp)
 
-![圖 10 一般活動資料表](/images/Chapter-Three/9.webp)
+![圖 10 一般活動資料表](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/9.webp)
 
-![圖 11 系列活動資料表](/images/Chapter-Three/10.webp)
+![圖 11 系列活動資料表](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/10.webp)
 
 ### 3.3.2 前端介面設計
 
 1. 註冊功能
 
-![圖 12 註冊功能示意圖](/images/Chapter-Three/11.webp)
+![圖 12 註冊功能示意圖](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/11.webp)
 
 2. 登入功能
 
-![圖 13 登入功能示意圖](/images/Chapter-Three/12.webp)
+![圖 13 登入功能示意圖](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/12.webp)
 
 3. 活動功能
 
-![圖 14 活動建立示意圖](/images/Chapter-Three/13.webp)
+![圖 14 活動建立示意圖](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/13.webp)
 
-![圖 15 活動報名示意圖](/images/Chapter-Three/14.webp)
+![圖 15 活動報名示意圖](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/14.webp)
 
 4. 履歷功能
 
-![圖 16 履歷功能示意圖](/images/Chapter-Three/15.webp)
+![圖 16 履歷功能示意圖](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/15.webp)
 
 ### 3.3.3 後端系統開發
 
-![圖 17 登入檢查程式碼說明](/images/Chapter-Three/16.webp)
+![圖 17 登入檢查程式碼說明](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/16.webp)
 
-![圖 18 檢查權限程式碼](/images/Chapter-Three/17.webp)
+![圖 18 檢查權限程式碼](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/17.webp)
 
-![圖 19 上傳履歷程式碼說明](/images/Chapter-Three/18.webp)
+![圖 19 上傳履歷程式碼說明](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/18.webp)
 
-![圖 20 企業使用者註冊程式碼說明](/images/Chapter-Three/19.webp)
+![圖 20 企業使用者註冊程式碼說明](/D0683497/TsheThauLoo/wiki/images/Chapter-Three/19.webp)
